@@ -1,0 +1,42 @@
+/* THE LOOK OF THE WHOLE SITE. Change a value here and it changes everywhere.
+   Project colors live with each project in content.js. */
+@font-face{
+  font-family:"Instrument Sans";
+  src:url("../fonts/instrument-sans.woff2") format("woff2");
+  font-weight:400 700;font-stretch:75% 100%;font-display:swap;
+}
+/* Shown only in the Liberation case study */
+@font-face{font-family:"Patrick Hand";src:url("../fonts/patrick-hand.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Poppins";src:url("../fonts/poppins.woff2") format("woff2");font-weight:500;font-display:swap}
+:root{
+  /* Color */
+  --paper:#ffffff;
+  --ink:#1f0a12;        /* near-black wine: text */
+  --signal:#ff4a1c;     /* focus and text selection */
+  --blush:#ffe6ec;      /* selected work, contact */
+  --line:rgb(31 10 18/.16);   /* dividers */
+
+  /* Type */
+  --font:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --size-hero:clamp(2.6rem,min(6.4vw,11.4svh),8rem);
+  --size-title:clamp(2.1rem,4.2vw,4.25rem);
+  --size-layer:clamp(1.35rem,2.5vw,2.35rem);
+  --size-lead:clamp(1.15rem,1.6vw,1.5rem);
+  --size-body:1.0625rem;
+  --size-small:.9375rem;
+  --weight-title:500;
+  --tight:-.035em;
+
+  /* Space: every gap on the site is one of these */
+  --gutter:clamp(1.25rem,3.5vw,3.5rem);    /* page edges */
+  --section:clamp(4.5rem,9vw,9rem);        /* above and below a section */
+  --block:clamp(1.75rem,3vw,3rem);         /* between blocks */
+  --near:1.25rem;                          /* between a title and its text */
+
+  --header:4rem;
+
+  /* Link hovers and page changes. Everything else is in scripts/motion.js */
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --fast:.25s;
+  --slow:.9s;
+}
